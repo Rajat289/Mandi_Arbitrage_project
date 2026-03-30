@@ -1,0 +1,335 @@
+State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_Price,Max_Price,Modal_Price,Commodity_Code
+Maharashtra,Yavatmal,Cottoncity Agro Foods Private Ltd,Cotton,Other,FAQ,22/05/2025,6000,7000,6275,15
+Maharashtra,Yavatmal,Cottoncity Agro Foods Private Ltd,Cotton,Other,FAQ,24/04/2025,6900,7700,7525,15
+Maharashtra,Yavatmal,Cottoncity Agro Foods Private Ltd,Cotton,Other,FAQ,08/05/2025,7000,7650,7295,15
+Maharashtra,Yavatmal,Cottoncity Agro Foods Private Ltd,Cotton,Other,FAQ,09/05/2025,7000,7650,7355,15
+Maharashtra,Yavatmal,Cottoncity Agro Foods Private Ltd,Cotton,Other,FAQ,16/05/2025,7000,7650,7530,15
+Maharashtra,Yavatmal,Cottoncity Agro Foods Private Ltd,Cotton,Other,FAQ,19/05/2025,7000,7600,7275,15
+Maharashtra,Yavatmal,Cottoncity Agro Foods Private Ltd,Cotton,Other,FAQ,21/05/2025,7000,7600,7195,15
+Maharashtra,Yavatmal,Cottoncity Agro Foods Private Ltd,Cotton,Other,FAQ,22/04/2025,7000,7750,7625,15
+Maharashtra,Yavatmal,Cottoncity Agro Foods Private Ltd,Cotton,Other,FAQ,15/05/2025,7000,7650,7405,15
+Maharashtra,Yavatmal,Cottoncity Agro Foods Private Ltd,Cotton,Other,FAQ,23/05/2025,6700,7600,7000,15
+Maharashtra,Yavatmal,Cottoncity Agro Foods Private Ltd,Cotton,Other,FAQ,25/04/2025,7000,7725,7590,15
+Maharashtra,Yavatmal,Cottoncity Agro Foods Private Ltd,Cotton,Other,FAQ,20/05/2025,7000,7600,7185,15
+Maharashtra,Yavatmal,Ghatanji,Cotton,LRA,FAQ,11/04/2025,7250,7900,7500,15
+Maharashtra,Yavatmal,Ghatanji,Cotton,LRA,FAQ,15/04/2025,7200,7900,7500,15
+Maharashtra,Yavatmal,Ghatanji,Cotton,LRA,FAQ,22/04/2025,7500,7900,7800,15
+Maharashtra,Yavatmal,Ghatanji,Cotton,LRA,Non-FAQ,02/04/2025,6850,7100,7000,15
+Maharashtra,Yavatmal,Ghatanji,Cotton,LRA,FAQ,04/04/2025,7130,8000,7550,15
+Maharashtra,Yavatmal,Ghatanji,Cotton,LRA,Non-FAQ,09/04/2025,6800,7100,7000,15
+Maharashtra,Yavatmal,Ghatanji,Cotton,LRA,FAQ,16/04/2025,7250,7900,7500,15
+Maharashtra,Yavatmal,Ghatanji,Cotton,LRA,FAQ,03/04/2025,7150,8000,7550,15
+Maharashtra,Yavatmal,Ghatanji,Cotton,LRA,FAQ,25/04/2025,7250,7900,7550,15
+Maharashtra,Yavatmal,Ghatanji,Cotton,LRA,FAQ,17/04/2025,7200,7900,7500,15
+Maharashtra,Yavatmal,Ghatanji,Cotton,LRA,FAQ,28/04/2025,7200,7900,7500,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,31/12/2025,7500,7700,7650,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,29/12/2025,7400,7700,7550,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,15/01/2026,7720,8200,7950,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,06/01/2026,7500,7700,7650,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,13/02/2026,7000,7700,7600,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,06/03/2026,7720,8005,7850,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,07/03/2026,7720,7930,7850,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,14/03/2026,7720,7900,7850,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,08/12/2025,7000,7400,7200,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,05/12/2025,7000,7400,7200,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,11/12/2025,7000,7500,7200,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,07/01/2026,7500,7700,7650,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,21/01/2026,7750,8320,8000,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,10/02/2026,7500,7700,7650,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,24/02/2026,7200,7700,7500,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,25/02/2026,7000,7700,7300,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,05/03/2026,7720,7900,7850,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,27/03/2026,7730,8150,7950,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,22/12/2025,7000,7600,7200,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,24/12/2025,7300,7670,7450,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,15/12/2025,7000,7500,7200,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,01/01/2026,7500,7700,7650,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,13/01/2026,7715,8300,7900,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,09/01/2026,7500,7700,7650,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,14/01/2026,7720,8250,8000,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,22/01/2026,7720,8250,8000,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,12/02/2026,7200,7700,7500,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,17/02/2026,7500,7700,7600,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,16/12/2025,6950,7470,7200,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,17/12/2025,7000,7505,7200,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,19/12/2025,7000,7505,7200,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,02/01/2026,7400,7700,7550,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,16/01/2026,7720,8250,8000,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,20/01/2026,7750,8250,8000,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,03/02/2026,7720,7975,7800,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,11/02/2026,7500,7700,7600,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,11/03/2026,7710,7930,7750,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,04/12/2025,6900,7380,7000,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,30/12/2025,7400,7700,7550,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,05/01/2026,7500,7700,7650,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,08/01/2026,7500,7700,7650,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,12/01/2026,7720,8310,8000,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,19/01/2026,7750,8275,8100,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,09/02/2026,7500,7700,7650,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,18/02/2026,7500,7700,7650,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,20/02/2026,7000,7700,7500,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,Non-FAQ,23/02/2026,7100,7700,7500,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,13/03/2026,7720,7930,7850,15
+Maharashtra,Yavatmal,Ghatanji APMC,Cotton,LRA,FAQ,18/03/2026,7710,7850,7750,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,01/04/2025,6600,7750,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,17/04/2025,6500,7925,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,23/04/2025,6000,7875,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,25/04/2025,6000,7825,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,05/04/2025,6500,7850,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,28/04/2025,6000,7800,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,07/05/2025,6000,7575,7300,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,Local,01/11/2025,6500,6740,6650,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,Local,15/10/2025,6525,6525,6525,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,04/04/2025,5900,7900,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,18/04/2025,6000,7900,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,29/04/2025,5900,7770,7300,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,19/04/2025,5600,7875,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,16/05/2025,7600,7600,7600,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,Local,16/10/2025,6500,6550,6525,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,Local,20/10/2025,6500,6575,6550,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,09/04/2025,6000,7800,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,11/04/2025,6300,7825,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,01/05/2025,6000,7650,7200,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,Local,31/10/2025,6400,6700,6600,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,A.K. 235 (Unginned),FAQ,22/04/2025,6000,7875,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,10/04/2025,5700,7800,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,30/04/2025,5700,7700,7300,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,08/04/2025,6500,7800,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,16/04/2025,6500,7925,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,26/04/2025,6000,7825,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,08/05/2025,7000,7000,7000,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,09/05/2025,6200,7575,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,Local,18/10/2025,6525,6575,6550,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,02/05/2025,6000,7625,7300,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,06/05/2025,6600,7575,7350,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,02/04/2025,6000,7900,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,03/04/2025,6500,7900,7600,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,14/04/2025,6000,7900,7400,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,15/04/2025,5700,7925,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,24/04/2025,6000,7900,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,07/04/2025,6500,7825,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,FAQ,12/04/2025,6000,7900,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,Local,03/11/2025,6500,6800,6650,15
+Maharashtra,Yavatmal,Jagdamba Agrocare,Cotton,Other,Local,28/10/2025,6600,6700,6650,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,01/11/2025,6500,6740,6650,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,21/01/2026,7400,7950,7850,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,09/01/2026,7325,7875,7800,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,01/01/2026,7000,7575,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,25/03/2026,6700,7900,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,04/02/2026,7300,7825,7700,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,06/02/2026,6900,7900,7800,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,09/03/2026,6500,7675,7000,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,16/02/2026,6800,7700,7600,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,21/02/2026,6700,7625,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,A.K. 235 (Unginned),Local,19/02/2026,6400,7600,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,05/11/2025,6540,6800,6700,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,30/12/2025,7200,7570,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,27/01/2026,7325,8075,7900,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,11/02/2026,6300,7650,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,12/02/2026,6900,7625,7600,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,17/03/2026,6700,7800,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,03/02/2026,6900,7850,7700,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,12/03/2026,6700,7850,7700,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,23/02/2026,6700,7650,7550,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,26/02/2026,6850,7700,7000,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,06/03/2026,6600,7700,7300,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,10/03/2026,6700,7850,7700,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,22/01/2026,7400,7950,7900,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,23/01/2026,7400,8050,7900,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,29/01/2026,7300,8050,7900,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,02/03/2026,6700,7750,7600,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,20/03/2026,6500,7900,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,23/03/2026,6700,8000,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,05/02/2026,6900,7850,7700,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,16/03/2026,6700,7800,7200,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,03/11/2025,6500,6800,6650,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,20/01/2026,7400,8100,7900,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,26/01/2026,7350,8050,7900,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,10/02/2026,6900,7700,7600,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,05/03/2026,6550,7750,7600,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,17/02/2026,6800,7700,7600,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,A.K. 235 (Unginned),Local,13/03/2026,6700,7800,7700,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,14/03/2026,6700,7800,7700,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,19/12/2025,7200,7450,7375,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,09/12/2025,7150,7400,7350,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,13/01/2026,7350,8150,8000,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,28/01/2026,7300,8075,7950,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,30/01/2026,7300,8050,7900,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,24/01/2026,7400,8050,7900,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,13/02/2026,6600,7700,7600,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,14/02/2026,6700,7650,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,25/02/2026,6950,7700,7250,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,28/02/2026,6700,7750,7350,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,09/02/2026,6900,7800,7700,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,18/02/2026,6400,7625,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,20/02/2026,6400,7650,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,21/03/2026,6500,7950,7600,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,Other,Local,18/03/2026,6700,7800,7500,15
+Maharashtra,Yavatmal,Jagdamba Agrocare APMC,Cotton,A.K. 235 (Unginned),Local,03/02/2026,6900,7850,7700,15
+Maharashtra,Yavatmal,Kisan Market Yard,Cotton,Other,FAQ,11/04/2025,5600,7200,5600,15
+Maharashtra,Yavatmal,Kisan Market Yard,Cotton,Other,Local,01/11/2025,6200,6700,6613,15
+Maharashtra,Yavatmal,Kisan Market Yard,Cotton,Other,FAQ,08/04/2025,6500,6500,6500,15
+Maharashtra,Yavatmal,Kisan Market Yard,Cotton,Other,Local,17/10/2025,6850,7000,6850,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,18/12/2025,6700,6950,6750,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,04/12/2025,6600,6700,6678,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,22/12/2025,6750,6950,6850,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,22/01/2026,7200,7500,7239,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,23/01/2026,6750,7675,7356,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,06/02/2026,7000,7500,7300,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,09/03/2026,5700,5700,5700,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,08/12/2025,6600,6850,6718,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,10/01/2026,6850,7300,7061,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,01/01/2026,6700,7100,6770,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,16/01/2026,6750,7600,6750,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,03/01/2026,6750,7030,6924,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,14/03/2026,5600,5600,5600,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,23/03/2026,5650,5650,5650,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,02/12/2025,6600,6850,6810,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,09/12/2025,6650,6850,6697,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,24/01/2026,6750,7640,7304,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,26/02/2026,5910,5910,5910,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,27/03/2026,5850,5850,5850,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,05/11/2025,6000,6800,6195,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,26/12/2025,6700,7000,6753,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,28/02/2026,5600,5600,5600,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,18/02/2026,6050,6150,6111,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,18/03/2026,5600,5600,5600,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,01/11/2025,6200,6700,6613,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,17/01/2026,7200,7600,7549,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,08/01/2026,6800,7400,7205,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,07/02/2026,6000,7300,6000,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,07/03/2026,5700,5700,5700,15
+Maharashtra,Yavatmal,Kisan Market Yard APMC,Cotton,Other,Local,21/02/2026,5500,5500,5500,15
+Maharashtra,Yavatmal,Mahagaon,Cotton,Desi,Local,08/10/2025,6500,7000,6800,15
+Maharashtra,Yavatmal,Mahagaon,Cotton,Desi,Local,09/10/2025,5650,6500,6100,15
+Maharashtra,Yavatmal,Mahagaon APMC,Cotton,Desi,Local,25/02/2026,7500,8000,7800,15
+Maharashtra,Yavatmal,Maregoan,Cotton,Desi,Local,22/04/2025,7050,7750,7350,15
+Maharashtra,Yavatmal,Maregoan,Cotton,Desi,Local,14/04/2025,7050,7750,7350,15
+Maharashtra,Yavatmal,Maregoan,Cotton,Desi,Local,15/04/2025,7050,7750,7350,15
+Maharashtra,Yavatmal,Maregoan,Cotton,Desi,Local,01/04/2025,6850,7550,7150,15
+Maharashtra,Yavatmal,Maregoan,Cotton,Desi,Local,17/04/2025,7050,7750,7350,15
+Maharashtra,Yavatmal,Maregoan,Cotton,Desi,Local,21/04/2025,7050,7750,7350,15
+Maharashtra,Yavatmal,Maregoan,Cotton,Desi,Local,03/04/2025,7050,7650,7350,15
+Maharashtra,Yavatmal,Maregoan,Cotton,H-4(A) 27mm FIne,FAQ,02/04/2025,7401,7601,7501,15
+Maharashtra,Yavatmal,Maregoan APMC,Cotton,H-4(A) 27mm FIne,FAQ,18/02/2026,7775,8010,7849,15
+Maharashtra,Yavatmal,Maregoan APMC,Cotton,H-4(A) 27mm FIne,FAQ,20/02/2026,7779,8010,7849,15
+Maharashtra,Yavatmal,Maregoan APMC,Cotton,Desi,Local,21/02/2026,6900,7600,7300,15
+Maharashtra,Yavatmal,Maregoan APMC,Cotton,H-4(A) 27mm FIne,FAQ,23/02/2026,7769,8010,7849,15
+Maharashtra,Yavatmal,Maregoan APMC,Cotton,Desi,Non-FAQ,22/02/2026,7025,7625,7325,15
+Maharashtra,Yavatmal,Maregoan APMC,Cotton,H-4(A) 27mm FIne,FAQ,17/02/2026,7785,8010,7849,15
+Maharashtra,Yavatmal,Ner Parasopant,Cotton,Desi,Local,02/05/2025,7000,7000,7000,15
+Maharashtra,Yavatmal,Ner Parasopant,Cotton,Desi,Non-FAQ,23/04/2025,6800,6800,6800,15
+Maharashtra,Yavatmal,Ner Parasopant,Cotton,Desi,Local,24/04/2025,7000,7000,7000,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,04/02/2026,7200,7200,7200,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,28/02/2026,6800,6800,6800,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,09/03/2026,7000,7000,7000,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,04/03/2026,6700,6700,6700,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,06/03/2026,6500,6500,6500,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,06/01/2026,7500,7500,7500,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,11/03/2026,7100,7100,7100,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,12/03/2026,7000,7000,7000,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,16/02/2026,7300,7300,7300,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,26/02/2026,6800,6800,6800,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,10/03/2026,7200,7200,7200,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,13/03/2026,7000,7000,7000,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,12/01/2026,7800,7800,7800,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,05/02/2026,7250,7250,7250,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,09/02/2026,7200,7200,7200,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,11/02/2026,7000,7000,7000,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,12/02/2026,7000,7000,7000,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,23/02/2026,7000,7000,7000,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,25/02/2026,6750,6750,6750,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,27/02/2026,7000,7000,7000,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,09/01/2026,7500,7500,7500,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,05/03/2026,6500,6500,6500,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,23/03/2026,6500,6500,6500,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,06/02/2026,7300,7300,7300,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,17/02/2026,7300,7300,7300,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,20/02/2026,7300,7300,7300,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,02/03/2026,6500,6500,6500,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,13/02/2026,7000,7000,7000,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,10/02/2026,7100,7100,7100,15
+Maharashtra,Yavatmal,Ner Parasopant APMC,Cotton,Desi,Local,24/02/2026,6700,6700,6700,15
+Maharashtra,Yavatmal,Ralegaon,Cotton,Other,Local,17/04/2025,7000,7920,7800,15
+Maharashtra,Yavatmal,Ralegaon,Cotton,Other,Local,02/04/2025,7000,7900,7800,15
+Maharashtra,Yavatmal,Ralegaon,Cotton,Other,Local,16/04/2025,7000,7930,7850,15
+Maharashtra,Yavatmal,Ralegaon,Cotton,Other,Local,19/04/2025,7000,7935,7800,15
+Maharashtra,Yavatmal,Ralegaon,Cotton,Other,Local,11/04/2025,7000,7920,7800,15
+Maharashtra,Yavatmal,Ralegaon,Cotton,Other,Local,12/04/2025,7000,7935,7850,15
+Maharashtra,Yavatmal,Ralegaon,Cotton,Other,Local,15/04/2025,7000,7900,7800,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,04/02/2026,7400,8070,7800,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,10/03/2026,7100,8010,7900,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,24/03/2026,6700,8140,7900,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,25/03/2026,6800,8140,7900,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,05/03/2026,6800,8010,7800,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,28/03/2026,7100,8260,8000,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,27/03/2026,7000,8200,7950,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,06/02/2026,7400,8105,7850,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,09/03/2026,6800,8010,7900,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,23/03/2026,6700,8230,7900,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,05/02/2026,7400,8090,7800,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,21/02/2026,7100,7545,7450,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,06/03/2026,6800,8010,7850,15
+Maharashtra,Yavatmal,Ralegaon APMC,Cotton,Other,Local,11/03/2026,7100,8010,7900,15
+Maharashtra,Yavatmal,Shekari Krushi Khajgi Bazar APMC,Cotton,Other,Local,25/03/2026,7625,7625,7625,15
+Maharashtra,Yavatmal,Shekari Krushi Khajgi Bazar APMC,Cotton,Other,Local,13/03/2026,7235,7235,7235,15
+Maharashtra,Yavatmal,Shekari Krushi Khajgi Bazar APMC,Cotton,Other,Local,26/03/2026,7500,7500,7500,15
+Maharashtra,Yavatmal,Shekari Krushi Khajgi Bazar APMC,Cotton,Other,Local,17/03/2026,7305,7305,7305,15
+Maharashtra,Yavatmal,Shekari Krushi Khajgi Bazar APMC,Cotton,Other,Local,23/03/2026,7405,7440,7420,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,22/12/2025,7689,8010,7976,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,15/12/2025,7735,8060,7979,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,04/12/2025,7735,8060,7913,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,08/12/2025,7735,8060,7912,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,05/12/2025,7735,8060,7978,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,15/01/2026,7929,8010,7960,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,13/01/2026,7929,8010,7979,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,27/01/2026,7849,8010,7986,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,28/01/2026,7949,8010,7980,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,09/02/2026,7849,8010,7922,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,17/02/2026,7689,8010,7900,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,25/02/2026,7689,8010,7911,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,26/02/2026,7689,8010,7923,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,19/12/2025,7737,8060,8022,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,06/01/2026,7689,8010,7977,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,12/01/2026,7897,8010,7979,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,10/02/2026,7849,8010,7945,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,09/03/2026,7689,8010,7890,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,27/02/2026,7689,8010,7952,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,06/03/2026,7689,8010,7899,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,30/12/2025,7849,8010,7978,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,31/12/2025,7929,8010,7981,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,16/12/2025,7735,8060,7979,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,23/12/2025,7689,8010,7977,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,10/12/2025,7735,8060,7934,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,17/12/2025,7878,8060,8007,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,07/01/2026,7849,8010,7984,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,08/01/2026,7729,8010,7978,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,30/01/2026,7949,8010,7980,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,04/02/2026,7849,8010,7949,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,05/02/2026,7689,8010,7895,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,20/02/2026,7689,8010,7890,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,23/02/2026,7689,8010,7925,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,24/02/2026,7689,8010,7916,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,11/03/2026,7689,8010,7872,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,12/03/2026,7689,8010,7873,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,29/12/2025,7878,8010,7982,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,03/12/2025,7735,8060,7886,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,01/12/2025,7735,8060,7898,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,16/01/2026,7929,8010,7930,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,02/01/2026,7890,8010,7980,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,29/01/2026,7949,8010,7968,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,03/02/2026,7689,8010,7866,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,09/12/2025,7735,8060,7926,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,18/12/2025,7737,8060,7994,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,11/12/2025,7735,8060,7933,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,21/01/2026,7849,8010,7900,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,01/01/2026,7890,8010,7950,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,05/01/2026,7849,8010,7972,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,14/01/2026,7929,8010,7950,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,06/02/2026,7689,8010,7900,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,11/02/2026,7849,8010,7943,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,02/02/2026,7949,8010,7950,15
+Maharashtra,Yavatmal,Vani APMC,Cotton,Desi,Local,10/03/2026,7689,8010,7890,15
+Maharashtra,Yavatmal,ZariZamini APMC,Cotton,Other,FAQ,10/12/2025,8060,8060,8060,15
+Maharashtra,Yavatmal,ZariZamini APMC,Cotton,Other,FAQ,19/02/2026,8000,8010,8003,15
+Maharashtra,Yavatmal,ZariZamini APMC,Cotton,Other,FAQ,16/02/2026,7710,8010,7800,15

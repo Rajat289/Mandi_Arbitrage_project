@@ -1,0 +1,967 @@
+State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_Price,Max_Price,Modal_Price,Commodity_Code
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,19/04/2025,7200,7900,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,20/04/2025,7300,7950,7550,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,02/05/2025,7300,7800,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,16/05/2025,7300,7800,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,07/04/2025,7200,7750,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,22/04/2025,7300,7950,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,03/05/2025,7300,7750,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,09/05/2025,7300,7700,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,12/06/2025,7300,7600,7400,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,15/06/2025,7300,7600,7400,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,17/06/2025,7300,7650,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,26/06/2025,7300,7600,7400,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,04/04/2025,7200,7850,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,10/04/2025,7200,7750,7450,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,21/05/2025,7300,7750,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,28/05/2025,7300,7700,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,27/06/2025,7300,7600,7400,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,30/06/2025,7300,7650,7400,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,02/11/2025,6900,7100,7021,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,01/04/2025,7150,7650,7300,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,06/04/2025,7200,7750,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,11/04/2025,7200,7850,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,01/05/2025,7300,7800,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,04/05/2025,7300,7750,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,06/05/2025,7300,7750,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,08/05/2025,7300,7700,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,25/05/2025,7300,7750,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,27/05/2025,7300,7750,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,05/06/2025,7300,7700,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,13/06/2025,7300,7600,7400,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,29/06/2025,7300,7600,7400,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,03/11/2025,7000,7100,7050,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,19/06/2025,7300,7650,7400,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,23/06/2025,7300,7600,7400,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,05/05/2025,7300,7750,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,23/05/2025,7300,7750,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,24/05/2025,7300,7750,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,26/05/2025,7300,7750,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,18/04/2025,7200,7900,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,25/04/2025,7300,7900,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,FAQ,23/04/2025,7300,7950,7500,15
+Maharashtra,Wardha,Arvi,Cotton,H-4(A) 27mm FIne,Non-FAQ,01/11/2025,6900,7050,7021,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,11/12/2025,7100,7500,7300,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,04/12/2025,6900,7350,7000,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,09/12/2025,7100,7450,7250,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,17/12/2025,7100,7500,7300,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,28/12/2025,7100,7320,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,09/01/2026,7710,7850,7800,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,16/01/2026,7720,8000,7900,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,26/01/2026,7750,8000,7900,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,06/02/2026,7710,7850,7800,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,11/02/2026,7400,7550,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,26/02/2026,7300,7600,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,27/02/2026,7300,7650,7400,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,08/03/2026,7300,7650,7600,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,19/03/2026,7300,7700,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,15/03/2026,7300,7600,7400,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,24/03/2026,7710,7900,7800,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,31/12/2025,7100,7700,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,25/12/2025,7100,7600,7400,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,21/01/2026,7710,7950,7800,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,02/01/2026,7100,7700,7300,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,01/01/2026,7000,7650,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,13/01/2026,7750,8100,7800,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,30/01/2026,7750,7950,7900,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,05/02/2026,7710,7800,7750,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,20/02/2026,7350,7550,7450,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,22/02/2026,7400,7600,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,01/03/2026,7300,7650,7400,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,17/03/2026,6300,7600,7450,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,16/03/2026,7300,7600,7450,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,22/03/2026,7250,7700,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,07/12/2025,7100,7450,7250,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,19/12/2025,7100,7500,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,10/12/2025,7100,7500,7300,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,03/11/2025,7000,7100,7050,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,02/11/2025,6900,7100,7021,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,22/01/2026,7710,7950,7800,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,18/01/2026,7750,8050,7900,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,04/01/2026,7100,7700,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,05/01/2026,7100,7700,7400,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,29/01/2026,7710,8050,7900,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,03/02/2026,7720,7850,7800,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,09/02/2026,7400,7700,7600,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,10/02/2026,7350,7600,7400,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,12/02/2026,7400,7600,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,06/03/2026,7300,7650,7450,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,11/03/2026,7300,7650,7400,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,23/03/2026,7710,7850,7800,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,02/12/2025,7100,7300,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,03/12/2025,6900,7350,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,08/12/2025,7100,7450,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,05/12/2025,7000,7400,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,14/12/2025,7100,7450,7300,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,21/12/2025,7100,7450,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,23/12/2025,7100,7520,7300,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,16/12/2025,7100,7500,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,01/11/2025,6900,7050,7021,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,23/01/2026,7710,8050,7900,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,11/01/2026,7710,7950,7800,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,08/01/2026,7100,7700,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,14/01/2026,7750,8050,7900,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,15/01/2026,7710,8050,7800,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,06/01/2026,7100,7700,7300,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,28/01/2026,7730,8050,7900,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,01/02/2026,7800,8000,7860,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,04/02/2026,7710,7800,7750,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,16/02/2026,7400,7600,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,24/02/2026,7400,7650,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,04/03/2026,7300,7600,7400,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,10/03/2026,7300,7700,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,13/03/2026,7300,7650,7400,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,27/03/2026,7730,8100,7800,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,18/12/2025,6900,7500,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,12/12/2025,7100,7400,7200,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,30/12/2025,7100,7650,7300,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,07/01/2026,7100,7700,7300,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,12/01/2026,7750,8050,7850,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,27/01/2026,7720,8050,8000,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,08/02/2026,7710,7800,7775,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,13/02/2026,7400,7550,7450,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,15/02/2026,7400,7600,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,17/02/2026,7400,7600,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,19/02/2026,7400,7550,7450,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,05/03/2026,7300,7600,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,09/03/2026,7350,7650,7500,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,Non-FAQ,12/03/2026,7300,7650,7400,15
+Maharashtra,Wardha,Arvi APMC,Cotton,H-4(A) 27mm FIne,FAQ,02/02/2026,7730,7900,7800,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,03/06/2025,7710,7850,7745,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,04/04/2025,7125,7930,7350,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,19/04/2025,7125,8020,7200,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,21/04/2025,7125,8060,7200,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,29/04/2025,7125,7960,7370,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,04/04/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,03/04/2025,6700,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,08/04/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,15/04/2025,6700,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,05/05/2025,7125,7975,7345,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,09/05/2025,7125,7925,7310,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,10/05/2025,7125,7895,7270,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,13/05/2025,7125,7895,7410,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,12/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,17/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,21/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,22/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,23/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,26/05/2025,6700,7120,6910,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,05/04/2025,7125,8000,7305,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,07/04/2025,7125,7985,7300,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,10/04/2025,6700,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,23/04/2025,7000,7120,7080,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,24/04/2025,7000,7120,7050,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,01/04/2025,7125,8000,7280,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,11/04/2025,7125,8000,7310,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,17/04/2025,7125,8030,7350,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,02/04/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,11/04/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,25/04/2025,7000,7120,7080,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,06/05/2025,7125,7975,7340,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,08/05/2025,7125,7935,7330,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,12/05/2025,7125,7875,7370,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,22/05/2025,7125,7920,7350,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,29/05/2025,7125,7890,7400,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,31/05/2025,7121,7890,7370,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,05/05/2025,6900,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,08/05/2025,6900,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,16/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,20/05/2025,6700,7120,6920,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,24/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,27/05/2025,6700,7120,6950,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,04/06/2025,6700,7705,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,05/06/2025,6700,7705,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,15/04/2025,7125,8035,7370,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,25/04/2025,7125,7975,7300,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,26/04/2025,7000,7120,7100,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,29/04/2025,7000,7120,7080,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,02/04/2025,7125,8070,7400,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,03/04/2025,7125,7915,7370,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,12/04/2025,7125,8045,7310,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,24/04/2025,7125,7985,7200,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,26/04/2025,7125,7970,7310,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,17/04/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,28/04/2025,7000,7120,7110,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,02/05/2025,7125,7945,7370,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,03/05/2025,7125,7950,7350,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,07/05/2025,7125,7960,7325,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,16/05/2025,7125,8045,7370,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,19/05/2025,7125,8035,7410,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,27/05/2025,7125,7910,7360,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,30/05/2025,7125,7595,7310,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,03/05/2025,6900,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,06/05/2025,6900,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,07/05/2025,6900,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,10/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,15/05/2025,6700,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,28/05/2025,7000,7120,7050,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,29/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,02/06/2025,7000,7120,7100,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,12/04/2025,6700,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,16/04/2025,6700,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,23/04/2025,7125,8005,7200,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,01/04/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,07/04/2025,6800,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,19/04/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,22/04/2025,7000,7120,7080,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,15/05/2025,7125,8035,7400,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,17/05/2025,7125,8010,7340,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,20/05/2025,7125,8025,7370,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,21/05/2025,7125,7990,7320,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,28/05/2025,7125,7800,7300,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,19/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,30/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,04/06/2025,7710,7810,7730,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,05/06/2025,7710,7765,7725,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,02/06/2025,7710,7895,7725,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,03/06/2025,6700,7705,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,23/05/2025,7125,7920,7345,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,24/05/2025,7125,7890,7370,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,26/05/2025,7125,7935,7315,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,02/05/2025,6900,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,09/05/2025,6800,7120,7000,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,13/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,31/05/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,08/04/2025,7125,7980,7300,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,10/04/2025,7125,7985,7370,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,16/04/2025,7125,8020,7340,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,22/04/2025,7125,8030,7200,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,FAQ,28/04/2025,7125,7990,7420,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,05/04/2025,6700,7120,6900,15
+Maharashtra,Wardha,Hinganghat,Cotton,Other,Non-FAQ,21/04/2025,7000,7120,7050,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,10/12/2025,7710,8060,7800,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,04/12/2025,7710,8060,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,31/12/2025,7200,7705,7630,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,30/12/2025,7200,7705,7500,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,05/12/2025,7000,7700,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,13/12/2025,7710,7725,7715,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,08/12/2025,7000,7705,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,10/11/2025,6400,7091,6500,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,11/11/2025,6500,7095,6700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,15/11/2025,6500,7305,6700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,12/01/2026,7500,7705,7690,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,21/01/2026,7710,8280,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,05/01/2026,7400,7700,7550,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,24/01/2026,7710,8335,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,31/01/2026,7500,7700,7600,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,01/01/2026,7400,7705,7600,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,03/01/2026,7200,7700,7450,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,06/01/2026,7400,7705,7590,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,16/03/2026,6700,7500,7000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,16/03/2026,7710,8000,7800,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,02/02/2026,7200,7700,7500,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,12/02/2026,7710,8010,7850,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,13/02/2026,7710,8010,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,23/02/2026,7710,7895,7780,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,23/02/2026,7000,7700,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,21/02/2026,7710,7900,7800,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,26/02/2026,7710,8010,7830,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,09/03/2026,7710,8015,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,11/03/2026,7710,8005,7800,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,12/03/2026,6700,7700,7000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,12/02/2026,7000,7700,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,13/02/2026,7000,7600,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,14/11/2025,6500,7315,6700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,18/11/2025,6500,7330,6700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,13/11/2025,6500,7170,6700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,12/12/2025,7000,7705,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,17/12/2025,7710,8060,7800,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,01/12/2025,7000,7690,7200,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,10/12/2025,7000,7705,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,31/12/2025,7710,8010,7940,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,08/12/2025,7710,8060,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,12/12/2025,7710,8060,7800,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,05/02/2026,7710,8095,7870,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,01/01/2026,7710,8010,7945,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,02/01/2026,7200,7705,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,10/01/2026,7712,8185,7895,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,14/01/2026,7650,7705,7700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,19/01/2026,7710,8295,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,16/01/2026,7710,8300,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,20/01/2026,7710,8275,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,23/01/2026,7710,8330,8100,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,27/01/2026,7710,8350,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,31/01/2026,7710,8145,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,11/02/2026,7710,8010,7880,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,11/02/2026,7000,7700,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,17/02/2026,7710,8010,7890,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,18/02/2026,7710,8010,7790,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,27/03/2026,7710,8200,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,28/03/2026,7710,8280,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,27/03/2026,6500,7500,7000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,28/03/2026,6500,7600,7000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,13/03/2026,6700,7600,7000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,24/03/2026,6500,7500,7000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,05/02/2026,7710,8150,7920,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,19/02/2026,7000,7700,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,21/02/2026,7000,7700,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,26/02/2026,7000,7700,7340,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,25/02/2026,7000,7690,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,05/03/2026,7000,7600,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,22/12/2025,7710,8010,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,20/12/2025,7710,7775,7735,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,19/12/2025,7200,7705,7470,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,23/12/2025,7200,7705,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,26/12/2025,7200,7705,7470,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,02/12/2025,7710,8060,7818,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,15/12/2025,7000,7705,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,29/12/2025,7710,8010,7895,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,04/12/2025,7000,7705,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,25/12/2025,7710,7825,7780,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,18/12/2025,7710,8060,7850,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,30/12/2025,7710,8010,7895,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,06/12/2025,7000,7685,7250,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,05/12/2025,7710,8060,7890,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,09/12/2025,7710,8060,7874,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,03/01/2026,7711,7985,7820,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,07/01/2026,7710,8065,7880,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,07/01/2026,7400,7700,7550,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,06/01/2026,7715,8045,7810,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,10/01/2026,7400,7700,7550,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,16/01/2026,7650,7705,7700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,20/01/2026,7700,7700,7700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,19/01/2026,7700,7700,7700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,21/01/2026,7700,7700,7700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,22/01/2026,7710,8335,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,28/01/2026,7600,7700,7650,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,09/02/2026,7200,7700,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,20/02/2026,7710,8010,7885,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,24/02/2026,7710,8010,7820,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,09/02/2026,7710,8010,7800,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,18/02/2026,7000,7500,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,25/02/2026,7710,8010,7800,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,20/02/2026,7000,7690,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,24/02/2026,7000,7700,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,28/02/2026,7000,7700,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,27/02/2026,7000,7700,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,06/03/2026,7000,7600,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,10/03/2026,7710,8010,7830,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,10/03/2026,7000,7600,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,13/03/2026,7710,8000,7800,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,02/02/2026,7710,8075,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,03/02/2026,7500,7700,7600,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,21/03/2026,6700,7500,7000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,24/03/2026,7710,8155,7950,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,17/03/2026,6700,7500,7000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,03/12/2025,7000,7670,7200,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,22/12/2025,7200,7705,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,23/12/2025,7710,8010,7785,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,26/12/2025,7710,8010,7865,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,18/12/2025,7100,7705,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,01/12/2025,7710,8060,7818,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,03/12/2025,7710,8060,7818,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,11/12/2025,7710,8060,7830,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,17/11/2025,6500,7345,6700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,02/01/2026,7710,8010,7990,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,13/01/2026,7710,8350,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,13/01/2026,7500,7705,7600,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,17/01/2026,7710,8355,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,23/01/2026,7700,7700,7700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,05/01/2026,7710,8015,7820,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,09/01/2026,7716,8170,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,22/01/2026,7700,7700,7700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,30/01/2026,7710,8185,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,20/03/2026,6700,7500,7000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,17/03/2026,7710,8060,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,18/03/2026,6700,7600,7200,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,21/03/2026,7710,8180,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,20/03/2026,7710,8150,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,23/03/2026,7710,8160,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,16/02/2026,7710,8010,7880,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,28/02/2026,7710,7950,7800,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,27/02/2026,7710,8010,7860,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,05/03/2026,7710,8010,7850,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,06/03/2026,7710,8010,7870,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,09/03/2026,7000,7700,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,05/02/2026,7500,7700,7600,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,17/02/2026,7000,7700,7350,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,12/11/2025,6000,7150,6500,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,20/11/2025,6600,7360,6800,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,20/12/2025,7200,7705,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,19/12/2025,7710,8060,7825,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,15/12/2025,7710,8060,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,29/12/2025,7200,7705,7500,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,02/12/2025,7000,7660,7200,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,25/12/2025,7200,7705,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,11/12/2025,7000,7705,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,09/12/2025,7000,7705,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,13/12/2025,7000,7705,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,16/12/2025,7710,8060,7830,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,16/12/2025,7000,7705,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,17/12/2025,7100,7705,7400,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,12/01/2026,7710,8300,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,14/01/2026,7710,8305,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,17/01/2026,7700,7700,7700,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,09/01/2026,7400,7700,7600,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,28/01/2026,7710,8245,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,30/01/2026,7500,7700,7600,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,03/02/2026,7710,8105,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,16/02/2026,7000,7500,7300,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,19/02/2026,7710,7865,7780,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,11/03/2026,6800,7600,7000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,12/03/2026,7710,8005,7830,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,18/03/2026,7710,8120,8000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,FAQ,25/03/2026,7710,8135,7900,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,25/03/2026,6500,7500,7000,15
+Maharashtra,Wardha,Hinganghat APMC,Cotton,Other,Non-FAQ,23/03/2026,6700,7500,7000,15
+Maharashtra,Wardha,Pulgaon,Cotton,Other,Non-FAQ,03/11/2025,6600,7209,7000,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,02/12/2025,7280,7600,7400,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,10/12/2025,7325,7581,7450,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,03/12/2025,7000,7600,7450,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,11/11/2025,6200,7071,6950,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,05/11/2025,6600,7100,6950,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,18/11/2025,6500,7250,7050,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,27/11/2025,6500,7530,7250,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,16/03/2026,7720,8000,7900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,16/03/2026,6500,7650,7550,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,14/03/2026,7710,7750,7735,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,23/02/2026,7715,8010,7800,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,21/02/2026,7710,7785,7750,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,28/02/2026,6500,7650,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,27/02/2026,7750,8010,7900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,06/03/2026,6975,7650,7580,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,07/03/2026,7710,7925,7800,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,07/03/2026,6900,7670,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,13/11/2025,6200,7055,6900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,28/11/2025,6300,7525,7250,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,24/11/2025,6100,7335,7150,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,22/11/2025,6500,7200,7050,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,16/12/2025,7000,7615,7450,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,18/12/2025,7200,7700,7450,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,12/02/2026,7769,8010,7850,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,17/02/2026,7000,7670,7525,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,18/02/2026,7715,8010,7785,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,18/02/2026,6800,7650,7550,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,14/02/2026,7725,7800,7770,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,14/02/2026,7200,7550,7465,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,13/03/2026,7725,8010,7850,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,14/03/2026,6800,7650,7480,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,24/03/2026,7720,8205,7865,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,20/03/2026,7725,8350,7950,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,20/03/2026,6500,7650,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,24/03/2026,6000,7650,7550,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,20/02/2026,7745,8010,7900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,21/02/2026,7000,7680,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,26/02/2026,7750,8010,7850,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,06/03/2026,7725,8010,7900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,10/03/2026,7720,8050,7900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,12/03/2026,6500,7650,7525,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,20/12/2025,7200,7500,7350,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,01/12/2025,7100,7515,7300,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,05/12/2025,6800,7625,7300,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,08/11/2025,6400,7200,7050,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,07/11/2025,6400,7111,6970,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,19/11/2025,6500,7200,7000,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,14/11/2025,6500,7100,6900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,16/02/2026,7725,8010,7900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,16/02/2026,7000,7665,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,12/02/2026,7000,7650,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,17/02/2026,7715,8010,7920,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,24/02/2026,7710,8010,7900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,25/02/2026,7710,8010,7800,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,11/03/2026,7720,8010,7930,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,27/03/2026,7725,8100,7950,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,28/03/2026,6000,7600,7485,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,17/03/2026,6500,7550,7400,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,23/03/2026,6000,7650,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,25/03/2026,6000,7650,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,28/03/2026,7800,8000,7900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,13/02/2026,7725,8010,7900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,23/03/2026,7715,8250,7950,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,09/12/2025,7000,7660,7450,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,12/12/2025,7300,7605,7470,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,11/12/2025,7105,7605,7400,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,13/12/2025,7150,7615,7450,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,06/11/2025,6100,7191,7025,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,15/11/2025,6400,7031,6900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,20/11/2025,6700,7200,7025,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,10/11/2025,6300,7000,6900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,12/11/2025,6500,7100,7000,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,29/11/2025,7005,7455,7260,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,27/03/2026,6000,7670,7480,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,13/03/2026,6900,7680,7450,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,17/03/2026,7715,7990,7800,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,18/03/2026,6500,7600,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,13/02/2026,7000,7650,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,05/03/2026,7710,8010,7850,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,09/03/2026,6800,7650,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,10/03/2026,6800,7675,7525,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,11/03/2026,6500,7650,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,23/02/2026,6900,7650,7450,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,28/02/2026,7725,7880,7765,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,27/02/2026,7000,7700,7650,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,02/03/2026,7000,7650,7550,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,05/03/2026,6650,7650,7585,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,03/11/2025,6600,7209,7000,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,17/11/2025,6300,7200,6925,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,26/11/2025,7000,7530,7250,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,21/11/2025,6700,7200,7050,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,25/11/2025,6800,7415,7200,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,04/12/2025,7000,7650,7350,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,08/12/2025,6805,7705,7400,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,06/12/2025,7000,7645,7350,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,15/12/2025,7200,7600,7450,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,17/12/2025,7200,7631,7450,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,24/02/2026,7000,7660,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,25/02/2026,7000,7650,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,26/02/2026,7000,7650,7490,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,09/03/2026,7725,8010,7900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,12/03/2026,7730,8010,7890,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,Non-FAQ,20/02/2026,7000,7680,7500,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,18/03/2026,7725,8180,7900,15
+Maharashtra,Wardha,Pulgaon APMC,Cotton,Other,FAQ,25/03/2026,7750,8325,7950,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,22/04/2025,6100,7900,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,07/04/2025,6500,7950,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,24/04/2025,6500,7900,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,06/05/2025,6500,7800,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,10/05/2025,6000,7850,7100,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,31/10/2025,6900,7000,6950,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,02/04/2025,6500,7800,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,04/04/2025,6500,7850,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,29/04/2025,6200,7900,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,08/04/2025,6500,7900,7100,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,28/04/2025,6500,7900,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,30/04/2025,6200,7850,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,03/04/2025,6500,7850,7100,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,16/04/2025,6500,7900,7100,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,19/04/2025,6200,7900,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,25/04/2025,6500,7900,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,18/04/2025,6500,7900,7100,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,01/05/2025,6200,7800,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,07/05/2025,6200,7800,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,24/05/2025,7700,7700,7700,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,01/11/2025,6750,7000,6900,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,10/04/2025,6800,7850,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,15/04/2025,6500,7850,7100,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,11/04/2025,6500,7850,7100,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,17/04/2025,6200,7950,7100,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,23/04/2025,6500,7900,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,02/05/2025,6200,7800,7200,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,03/05/2025,6500,7800,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,08/05/2025,6500,7800,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,09/05/2025,6500,7800,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,15/05/2025,6500,7800,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,05/05/2025,6500,7800,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,14/04/2025,6500,7950,7100,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,01/04/2025,6800,7900,7200,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,05/04/2025,6500,7850,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,09/04/2025,6500,7850,7100,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,12/04/2025,6500,7850,7000,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Local,30/10/2025,6900,7001,7001,15
+Maharashtra,Wardha,Samudrapur,Cotton,Other,Non-FAQ,03/11/2025,6500,7155,7000,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,20/12/2025,7000,7550,7200,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,10/12/2025,6900,8060,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,03/12/2025,6859,8060,7400,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,08/11/2025,6500,7100,7100,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,12/11/2025,6500,7050,6800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,13/11/2025,6500,7948,6900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,15/11/2025,6500,7100,6900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,17/11/2025,6700,8110,6900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,08/01/2026,7400,8010,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,24/01/2026,7450,8100,7900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,23/01/2026,7600,8150,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,07/01/2026,7400,8010,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,06/01/2026,7400,8010,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,12/03/2026,7200,8010,7600,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,18/03/2026,7000,7650,7400,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,26/03/2026,6400,7800,7200,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,04/02/2026,7400,8010,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,05/03/2026,7000,7700,7400,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,07/02/2026,7300,7900,7750,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,09/02/2026,7300,8010,7750,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,14/11/2025,6500,8110,6900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,20/11/2025,6700,8110,6900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,06/11/2025,6500,7000,6900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,07/11/2025,6500,7000,6800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,10/11/2025,6500,7200,6800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,05/11/2025,6500,7000,6900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,21/11/2025,6800,8110,6950,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,29/11/2025,6800,7300,7000,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,16/12/2025,7000,8060,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,23/12/2025,7000,8010,7550,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,30/12/2025,7000,8010,7700,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,13/12/2025,6900,7500,7200,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,24/12/2025,7000,8010,7550,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,04/12/2025,6900,8060,7740,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,09/12/2025,7000,8060,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,11/12/2025,6900,8060,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,10/01/2026,7400,8100,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,15/01/2026,7500,8100,7900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,14/01/2026,7500,8150,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,19/01/2026,7550,8300,7900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,20/01/2026,7600,8250,7900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,28/01/2026,7400,8100,7900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,29/01/2026,7500,8100,7900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,11/02/2026,6600,8010,7700,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,16/02/2026,7000,8010,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,13/02/2026,6800,8010,7700,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,17/03/2026,7000,7900,7600,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,02/02/2026,7400,8000,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,13/03/2026,7000,8010,7600,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,04/03/2026,7000,7775,7400,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,09/03/2026,7000,8010,7600,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,06/03/2026,7000,8010,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,31/12/2025,7000,8010,7600,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,01/12/2025,6700,8060,7200,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,17/12/2025,7000,8060,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,18/11/2025,6700,8110,6900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,19/11/2025,6700,8110,6900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,01/01/2026,7000,8010,7700,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,13/01/2026,7500,8150,7850,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,16/01/2026,7500,8100,7850,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,21/01/2026,7600,8200,7900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,30/01/2026,7500,8100,7900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,31/01/2026,7500,8100,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,14/02/2026,6700,7725,7450,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,25/02/2026,7000,8010,7700,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,19/03/2026,6500,7700,7400,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,28/03/2026,6400,7800,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,21/03/2026,6800,7720,7300,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,19/12/2025,7000,8060,7550,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,25/12/2025,7000,7600,7300,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,27/12/2025,7000,7700,7400,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,15/12/2025,7000,8060,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,24/11/2025,6750,8110,7000,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,27/11/2025,6800,8110,7000,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,03/01/2026,7200,7650,7450,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,22/01/2026,7600,8200,7900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,05/02/2026,7400,8010,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,02/03/2026,7000,7700,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,10/03/2026,7000,8010,7600,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,20/02/2026,6800,8010,7700,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,11/11/2025,6500,7866,6900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,01/11/2025,6750,7000,6900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Non-FAQ,03/11/2025,6500,7155,7000,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,26/11/2025,6700,8110,7100,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,22/11/2025,6650,7200,7000,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,28/11/2025,6800,8110,7300,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,29/12/2025,7100,8010,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,02/12/2025,6750,8060,7300,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,08/12/2025,6900,8060,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,06/12/2025,7000,7400,7100,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,18/12/2025,7000,8060,7500,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,12/01/2026,7500,8150,7850,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,09/01/2026,7400,8011,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,17/01/2026,7500,8100,7900,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,05/01/2026,7400,8010,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,06/02/2026,7300,8010,7800,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,23/02/2026,7000,8010,7700,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,26/02/2026,7000,8010,7600,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,10/02/2026,7300,8010,7700,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,17/02/2026,7000,8010,7700,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,19/02/2026,6800,7650,7450,15
+Maharashtra,Wardha,Samudrapur APMC,Cotton,Other,Local,21/02/2026,6800,7700,7500,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,22/12/2025,7737,8010,7850,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,06/01/2026,7737,8010,7840,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,01/01/2026,7737,8010,7800,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,05/01/2026,7737,8010,7840,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,24/12/2025,7737,8010,7800,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,02/01/2026,7737,8010,7850,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,07/01/2026,7737,8010,7840,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,19/12/2025,7710,8060,7830,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,31/12/2025,7737,8010,7800,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,29/12/2025,7750,8010,7800,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,30/12/2025,7737,8010,7800,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,23/12/2025,7737,8010,7850,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,18/12/2025,7710,8060,7850,15
+Maharashtra,Wardha,Sindi APMC,Cotton,Other,FAQ,09/01/2026,7737,8010,7869,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,15/04/2025,7550,7995,7860,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,25/04/2025,7550,7905,7850,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,08/04/2025,7550,7985,7850,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,26/04/2025,7550,7915,7850,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,19/05/2025,7750,7850,7800,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,22/04/2025,7555,7935,7850,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,24/04/2025,7550,7970,7850,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,02/05/2025,7550,7925,7830,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,08/05/2025,7550,7850,7750,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,09/05/2025,7550,7850,7790,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,12/04/2025,7540,7900,7800,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,19/04/2025,7550,8015,7950,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,11/04/2025,7550,7975,7840,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,16/04/2025,7560,8000,7950,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,28/04/2025,7550,7965,7860,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,03/05/2025,7550,7865,7800,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,05/05/2025,7550,7825,7750,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,10/05/2025,7550,7850,7750,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,15/05/2025,7550,7910,7850,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,16/05/2025,7550,7935,7900,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,21/04/2025,7550,7970,7900,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,29/04/2025,7550,7900,7850,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,06/05/2025,7550,7830,7800,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,07/05/2025,7550,7850,7800,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,17/05/2025,7550,7960,7850,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,17/04/2025,7550,8020,7950,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,07/04/2025,7551,7985,7800,15
+Maharashtra,Wardha,Sindi(Selu),Cotton,Other,FAQ,09/04/2025,7550,7910,7800,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,29/12/2025,7790,8010,7885,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,01/12/2025,7300,7480,7400,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,02/12/2025,7300,7500,7450,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,08/12/2025,7700,8060,7750,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,06/12/2025,7400,7595,7550,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,17/11/2025,6800,7260,7100,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,19/11/2025,6800,7250,7100,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,28/11/2025,7350,7490,7400,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,29/11/2025,7400,7480,7450,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,13/01/2026,8150,8340,8200,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,17/01/2026,8110,8350,8250,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,20/01/2026,8120,8290,8150,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,30/01/2026,8110,8185,8150,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,01/01/2026,7860,8010,7900,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,02/01/2026,7760,8010,7880,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,13/03/2026,7450,8010,7739,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,17/02/2026,7150,8010,7825,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,09/03/2026,7450,8010,7890,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,12/03/2026,7650,8010,7750,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,06/02/2026,7750,8040,7950,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,10/02/2026,7200,7885,7650,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,12/02/2026,7350,8010,7865,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,18/02/2026,7250,8010,7850,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,14/02/2026,7200,7850,7750,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,07/11/2025,7100,7150,7120,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,05/12/2025,7500,7580,7560,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,15/12/2025,7350,8060,7735,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,31/12/2025,7850,8010,7910,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,23/12/2025,7750,8010,7810,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,22/12/2025,7710,8010,7760,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,20/12/2025,7675,7760,7700,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,24/12/2025,7750,8010,7870,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,08/01/2026,7810,8035,7950,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,09/01/2026,8110,8200,8150,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,15/01/2026,8110,8290,8200,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,19/01/2026,8110,8315,8250,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,21/01/2026,8110,8290,8150,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,22/01/2026,8110,8285,8150,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,28/01/2026,8110,8300,8250,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,31/01/2026,8110,8190,8150,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,11/02/2026,7250,8010,7855,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,02/02/2026,8110,8145,8120,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,04/02/2026,7750,8035,7900,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,25/03/2026,7250,8100,7850,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,27/03/2026,6650,8050,7750,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,28/02/2026,7200,7880,7750,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,27/02/2026,7150,8010,7915,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,04/03/2026,7250,7550,7450,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,10/03/2026,7250,8010,7900,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,25/12/2025,7750,7865,7850,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,04/12/2025,7400,7525,7480,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,17/12/2025,7650,8060,7780,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,13/11/2025,6800,7100,7050,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,24/11/2025,6900,7350,7250,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,14/11/2025,6800,7225,7150,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,26/11/2025,7250,7425,7325,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,03/01/2026,7650,7910,7850,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,05/01/2026,7850,8010,7950,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,06/01/2026,7750,8010,7980,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,14/01/2026,8110,8325,8250,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,16/01/2026,8110,8315,8250,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,23/01/2026,8110,8300,8200,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,20/02/2026,7150,8010,7895,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,24/03/2026,5500,8095,7850,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,07/02/2026,7450,8000,7850,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,18/03/2026,7200,7970,7550,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,27/12/2025,7730,7860,7800,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,30/12/2025,7750,8010,7895,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,13/12/2025,7600,7755,7705,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,16/12/2025,7650,8060,7780,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,10/12/2025,7690,8060,7710,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,10/11/2025,7100,7200,7150,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,22/11/2025,6850,7290,7100,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,25/11/2025,7100,7380,7250,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,15/11/2025,6800,7240,7150,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,10/01/2026,8110,8245,8150,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,24/01/2026,8110,8300,8210,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,29/01/2026,8110,8285,8150,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,16/03/2026,6250,7875,7550,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,21/02/2026,7150,7900,7750,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,06/03/2026,7150,8010,7850,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,24/02/2026,7200,8010,7915,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,11/03/2026,7450,8010,7739,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,13/02/2026,7250,8010,7860,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,06/11/2025,7250,7272,7260,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,20/11/2025,7050,7245,7150,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,21/11/2025,7100,7245,7200,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,19/12/2025,7610,8060,7760,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,26/12/2025,7750,8010,7880,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,12/12/2025,7650,8060,7735,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,03/12/2025,7350,7505,7450,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,11/12/2025,7550,8060,7745,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,18/12/2025,7675,8060,7745,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,12/01/2026,8110,8345,8250,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,27/01/2026,8110,8305,8250,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,07/01/2026,7750,8010,7980,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,FAQ,03/02/2026,7750,8105,7950,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,09/02/2026,7450,7960,7750,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,23/02/2026,7250,8010,7825,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,25/02/2026,7150,8010,7950,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,07/03/2026,7650,8010,7750,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,26/02/2026,7150,8010,7925,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,02/03/2026,7250,7800,7450,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,05/03/2026,7175,7850,7650,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,17/03/2026,7000,7980,7650,15
+Maharashtra,Wardha,Sindi(Selu) APMC,Cotton,Other,Non-FAQ,23/03/2026,5500,8055,7750,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,15/04/2025,7121,7850,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,25/04/2025,7121,7900,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,07/04/2025,7121,7700,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,22/04/2025,7121,7900,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,24/04/2025,6500,7100,6950,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,07/05/2025,7121,7900,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,08/05/2025,7500,7900,7700,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,02/05/2025,7000,7100,7050,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,05/05/2025,7000,7100,7050,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,31/10/2025,7000,7200,7100,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,08/04/2025,7121,7850,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,21/04/2025,7121,7900,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,15/04/2025,6700,7100,6850,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,23/04/2025,7000,7100,7050,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,16/04/2025,7121,7900,7600,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,23/04/2025,7121,7900,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,28/04/2025,7121,8000,7625,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,07/04/2025,7000,7100,7050,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,21/04/2025,6700,7100,6950,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,28/04/2025,6900,7100,7000,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,06/05/2025,7121,7900,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,16/05/2025,7121,7850,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,06/05/2025,7000,7100,7050,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,16/05/2025,7000,7100,7050,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,29/04/2025,7121,8000,7650,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,11/04/2025,6750,7100,6950,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,25/04/2025,6750,7100,6900,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,01/04/2025,7550,7700,7625,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,11/04/2025,7121,7850,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,24/04/2025,7121,7900,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,09/04/2025,6750,7100,6950,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,22/04/2025,6750,7100,6950,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,02/05/2025,7121,8000,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,09/05/2025,7121,7850,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,09/04/2025,7121,7850,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,17/04/2025,6600,7100,6850,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,29/04/2025,7000,7100,7050,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,16/04/2025,6750,7100,7000,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,05/05/2025,7121,8000,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,07/05/2025,7000,7100,7050,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,15/05/2025,7650,7850,7750,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,09/05/2025,6500,7100,6850,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,02/04/2025,7600,7800,7700,15
+Maharashtra,Wardha,Wardha,Cotton,Other,FAQ,17/04/2025,7121,7850,7550,15
+Maharashtra,Wardha,Wardha,Cotton,Other,Non-FAQ,08/04/2025,6700,7100,6950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,26/12/2025,7745,8010,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,22/12/2025,7710,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,29/12/2025,7200,7700,7550,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,15/12/2025,7745,8060,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,07/11/2025,7000,7150,7100,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,26/11/2025,6900,7350,7150,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,08/01/2026,7350,7700,7550,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,13/01/2026,7745,8200,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,15/01/2026,7600,7700,7700,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,14/01/2026,7710,8250,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,19/01/2026,7710,8150,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,16/01/2026,7650,7700,7680,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,20/01/2026,7650,7700,7700,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,01/01/2026,7745,8010,7900,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,01/01/2026,7271,7700,7450,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,16/03/2026,7710,7750,7730,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,27/03/2026,7710,8000,7900,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,09/02/2026,6930,7700,7500,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,20/02/2026,7710,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,11/03/2026,7710,8010,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,20/11/2025,6700,7200,7050,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,12/11/2025,6800,7200,7100,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,11/11/2025,6700,7225,6950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,24/11/2025,6800,7200,7050,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,27/11/2025,6900,7350,7200,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,28/11/2025,7745,8110,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,25/11/2025,6900,7235,7100,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,27/11/2025,7745,8110,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,18/12/2025,7745,8060,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,08/12/2025,7745,8060,7900,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,15/12/2025,7000,7550,7300,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,16/12/2025,7000,7550,7350,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,17/12/2025,7100,7550,7350,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,08/01/2026,7745,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,13/01/2026,7600,7700,7650,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,12/01/2026,7745,8200,8010,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,09/01/2026,7745,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,15/01/2026,7710,8250,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,21/01/2026,7710,8200,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,22/01/2026,7600,7700,7650,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,28/01/2026,7825,8200,8050,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,16/02/2026,6500,7700,7250,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,17/02/2026,7710,8010,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,17/02/2026,7550,7700,7625,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,04/02/2026,7715,8000,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,23/02/2026,6500,7700,7200,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,20/02/2026,6550,7700,7250,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,24/02/2026,7710,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,24/02/2026,6500,7700,7450,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,26/02/2026,6500,7700,7350,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,27/02/2026,6525,7650,7250,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,05/03/2026,7710,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,10/03/2026,7710,8010,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,19/12/2025,7150,7625,7350,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,29/12/2025,7795,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,03/12/2025,7745,8060,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,16/12/2025,7745,8060,7900,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,18/12/2025,7100,7600,7450,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,20/11/2025,7746,8100,8100,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,24/11/2025,7735,8100,7900,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,21/11/2025,7735,8110,7900,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,25/11/2025,7735,8110,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,05/01/2026,7325,7700,7550,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,06/01/2026,7450,7700,7600,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,07/01/2026,7500,7700,7600,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,12/01/2026,7600,7700,7650,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,20/01/2026,7710,8250,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,21/01/2026,7700,7700,7700,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,10/02/2026,7710,8010,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,16/02/2026,7710,8010,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,10/02/2026,6950,7600,7450,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,26/02/2026,7710,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,10/03/2026,6700,7700,7450,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,25/03/2026,6600,7700,7550,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,27/03/2026,6850,7700,7550,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,25/03/2026,7710,7900,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,03/12/2025,6900,7400,7150,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,09/12/2025,6700,7550,7250,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,19/12/2025,7745,8060,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,23/12/2025,7150,7625,7450,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,22/12/2025,7150,7625,7450,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,30/12/2025,7250,7700,7550,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,17/12/2025,7745,8060,7925,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,10/11/2025,6900,7225,7150,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,17/11/2025,7785,8100,7900,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,21/11/2025,6700,7200,7050,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,26/11/2025,7735,8110,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,17/11/2025,6900,7100,7000,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,05/01/2026,7745,8010,7900,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,06/01/2026,7745,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,19/01/2026,7600,7700,7650,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,16/01/2026,7710,8225,8050,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,22/01/2026,7710,8225,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,23/01/2026,7710,8200,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,30/01/2026,7750,8150,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,23/03/2026,7800,7800,7800,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,05/03/2026,6500,7700,7450,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,28/11/2025,6900,7400,7200,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,24/12/2025,7745,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,24/12/2025,7150,7625,7350,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,23/12/2025,7745,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,26/12/2025,7150,7650,7350,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,31/12/2025,7745,8010,7900,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,31/12/2025,7250,7625,7350,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,30/12/2025,7745,8010,7900,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,04/12/2025,7745,8060,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,04/12/2025,6900,7400,7150,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,08/12/2025,7000,7500,7350,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,09/12/2025,7745,8060,7900,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,09/01/2026,7500,7700,7600,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,23/01/2026,7675,7700,7685,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,29/01/2026,7750,8200,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,07/01/2026,7745,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,02/02/2026,7750,8150,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,05/02/2026,7710,8025,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,09/02/2026,7710,8010,7950,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,23/02/2026,7710,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,11/03/2026,6700,7700,7350,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,FAQ,27/02/2026,7710,8010,7850,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,23/03/2026,6500,7700,7350,15
+Maharashtra,Wardha,Wardha APMC,Cotton,Other,Non-FAQ,16/03/2026,6500,7700,7250,15
